@@ -13,8 +13,9 @@ third_party {
   }
   homepage: "https://crates.io/crates/openssl"
   identifier {
-    type: "Archive"
-    value: "https://static.crates.io/crates/openssl/openssl-0.10.64.crate"
-    version: "0.10.64"
+    type: "Git"
+    value: "https://github.com/sfackler/rust-openssl.git"
+    version: "4a19cd48259e0755d9a9067f4c1a51ee63844c66"
+    closest_version: "openssl-v0.10.64"
   }
 }
