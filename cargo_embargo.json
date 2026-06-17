@@ -5,6 +5,7 @@
     "com.android.virt"
   ],
   "min_sdk_version": "29",
+  "ota_recovery_ramdisk_available": true,
   "extra_cfg": ["boringssl"],
   "features": [
     "unstable_boringssl"
